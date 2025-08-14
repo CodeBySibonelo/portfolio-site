@@ -1,8 +1,120 @@
-* { box-sizing: border-box; }
-body { font-family: system-ui, Arial, sans-serif; margin: 0; line-height: 1.6; }
-header { padding: 2rem; text-align: center; background: #f5f5f5; }
-main { max-width: 900px; margin: 0 auto; padding: 1.5rem; }
-h1, h2 { margin: 0.2rem 0 1rem; }
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Roboto', system-ui, Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #0073e6;
+  color: #fff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 { font-size: 2.5rem; margin: 0.5rem 0; }
+header p { font-size: 1rem; }
+
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 1rem;
+  object-fit: cover;
+  border: 3px solid #fff;
+}
+
+/* Main */
+main { max-width: 900px; margin: auto; padding: 2rem; }
+
 section { margin: 2rem 0; }
-.project { padding: 1rem; border: 1px solid #ddd; border-radius: 10px; margin-bottom: 1rem; }
-a { text-decoration: none; }
+
+.card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+h2 { color: #444; margin-bottom: 1rem; }
+
+ul { list-style: square inside; margin-left: 1rem; }
+
+/* Achievements & Certificates */
+.certificate {
+  display: inline-block;
+  margin: 0.5rem;
+  text-align: center;
+}
+
+.cert-img {
+  width: 200px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 0.3rem;
+}
+
+/* Projects */
+.project {
+  background: #f0f4f8;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  transition: transform 0.3s;
+}
+
+.project:hover { transform: scale(1.02); }
+
+.project-img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: #0073e6;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  margin: 0.2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover { background: #005bb5; }
+
+.btn-secondary {
+  background: #444;
+}
+
+.btn-secondary:hover { background: #222; }
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #eee;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  main { padding: 1rem; }
+  .project-img { max-width: 100%; }
+  .cert-img { max-width: 100%; }
+}
